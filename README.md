@@ -16,3 +16,12 @@ This is an opinionated template to give you a kick start into writing a LaTeX do
  7. See result in build/default folder ![result](doc/result.PNG)
  8. Click on left corner  ![open remote window](doc/OpenRemoteWindow.PNG) "Open remote window"
  9. Close remote connection ![close remote connection](doc/close.PNG)
+
+## Version
+
+If you tag your version, next release will be published.
+
+```bash
+git tag -a v2027.1 -m "First 2027 Release"
+git push origin v2027.1
+```
